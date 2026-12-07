@@ -3,8 +3,38 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Julez's Jam Station</title>
-  
+  <title>Circle of Fifths, Guitar Chords &amp; Scale Boxes for Improvisation | Julez's Jam Station</title>
+  <meta name="description" content="Pick a key and mode to see its diatonic chords on an interactive circle of fifths, playable guitar voicings, and pentatonic and full scale boxes to improvise over. Free, in your browser.">
+  <link rel="canonical" href="https://haimirich99.github.io/julez-music-box/">
+  <meta name="author" content="Enrico Santoro">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Julez's Jam Station">
+  <meta property="og:title" content="Julez's Jam Station: circle of fifths, chords and scale boxes for guitar improv">
+  <meta property="og:description" content="Pick a key, see its chords, get the voicings and the scale boxes to solo over.">
+  <meta property="og:url" content="https://haimirich99.github.io/julez-music-box/">
+  <meta property="og:image" content="https://haimirich99.github.io/julez-music-box/docs/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Interactive circle of fifths with the diatonic chords of C major">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Julez's Jam Station",
+    "url": "https://haimirich99.github.io/julez-music-box/",
+    "description": "Interactive circle of fifths with diatonic chords, guitar chord voicings and scale boxes for improvising in any key and mode.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "author": { "@type": "Person", "name": "Enrico Santoro", "url": "https://haimirich99.github.io/" }
+  }
+  </script>
+
   <!-- Google Fonts: Outfit (modern sans-serif) & JetBrains Mono (monospace for tabs) & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -919,6 +949,17 @@
       font-weight: 500;
     }
 
+    footer a { color: inherit; text-decoration: underline; }
+
+    .about { color: var(--muted); line-height: 1.65; }
+    .about .section-title { color: var(--text); font-size: 1.3rem; margin: 24px 0 12px; }
+    .about .section-title:first-child { margin-top: 0; }
+    .about ol { padding-left: 1.25rem; display: grid; gap: 8px; }
+    .about strong { color: var(--text); }
+    .about details { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--panel); padding: 12px 16px; margin-bottom: 8px; }
+    .about summary { cursor: pointer; font-weight: 600; color: var(--text); }
+    .about details p { margin-top: 8px; }
+
     /* Mobile view adaptation for the popup tooltip and layouts */
     @media (max-width: 480px) {
       body {
@@ -1098,8 +1139,35 @@
     <div class="tabs-grid" id="scaleTabsGrid"></div>
   </div>
 
+  <section class="card about" aria-labelledby="about-title">
+    <h2 class="section-title" id="about-title">How to use it</h2>
+    <ol>
+      <li><strong>Pick a key and a mode</strong> with the selectors, or click a slice of the circle of fifths. The chords that belong to the key light up: major, minor and diminished.</li>
+      <li><strong>Click a chord card</strong> to see up to three playable voicings, as a chord diagram or as text tab.</li>
+      <li><strong>Solo over it</strong> with the scale boxes above: the full scale and the pentatonic, already moved to your key, with the root notes highlighted.</li>
+    </ol>
+
+    <h2 class="section-title">FAQ</h2>
+    <details>
+      <summary>Which chords are in a key?</summary>
+      <p>The diatonic chords: one triad on each note of the scale, built by stacking every other note. In a major key they are I, ii, iii, IV, V, vi and vii° (in C major: C, Dm, Em, F, G, Am, B°). Pick any key and the app lists them for you.</p>
+    </details>
+    <details>
+      <summary>Which scale should I improvise with?</summary>
+      <p>If the song stays in one key, the pentatonic scale of that key is the safest start: five notes, no clashes. When you want more colour, move to the full seven-note scale. Both are shown as boxes on the fretboard.</p>
+    </details>
+    <details>
+      <summary>What is a scale box?</summary>
+      <p>A scale box is a shape on the guitar neck that covers a few frets and all six strings. Learn one box and you can play the scale in that position; learn the next ones and you can move along the neck.</p>
+    </details>
+    <details>
+      <summary>Does it work with modes like Dorian or Mixolydian?</summary>
+      <p>Yes for chords and scale notes: all seven modes are supported. The fretboard boxes are drawn for major and minor, so for the other modes the app maps you to the parent major key, which uses the same notes.</p>
+    </details>
+  </section>
+
   <footer>
-    <p>For Julez by Enrico</p>
+    <p>For Julez by <a href="https://haimirich99.github.io/">Enrico Santoro</a> · <a href="https://github.com/HaimiRich99/julez-music-box">source on GitHub</a></p>
   </footer>
 </div>
 
